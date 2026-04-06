@@ -1,0 +1,14 @@
+/home/craftube23/proyectos-c#/liga betplay/bin/Debug/net10.0/liga betplay
+/home/craftube23/proyectos-c#/liga betplay/bin/Debug/net10.0/liga betplay.deps.json
+/home/craftube23/proyectos-c#/liga betplay/bin/Debug/net10.0/liga betplay.runtimeconfig.json
+/home/craftube23/proyectos-c#/liga betplay/bin/Debug/net10.0/liga betplay.dll
+/home/craftube23/proyectos-c#/liga betplay/bin/Debug/net10.0/liga betplay.pdb
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.GeneratedMSBuildEditorConfig.editorconfig
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.AssemblyInfoInputs.cache
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.AssemblyInfo.cs
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.csproj.CoreCompileInputs.cache
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.dll
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/refint/liga betplay.dll
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.pdb
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/liga betplay.genruntimeconfig.cache
+/home/craftube23/proyectos-c#/liga betplay/obj/Debug/net10.0/ref/liga betplay.dll
